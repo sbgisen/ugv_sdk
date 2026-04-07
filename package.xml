@@ -5,7 +5,6 @@
   <version>0.8.2</version>
   <description>Weston Robot Platform SDK</description>
 
-  <author email="ruixiang.du@westonrobot.com">Ruixiang Du</author>
   <maintainer email="ruixiang.du@westonrobot.com">Ruixiang Du</maintainer>
 
   <license>BSD</license>
@@ -14,7 +13,11 @@
   <url type="bugtracker">https://github.com/westonrobot/ugv_sdk/issues</url>
   <url type="repository">https://github.com/westonrobot/ugv_sdk</url>
 
-  <buildtool_depend condition="$ROS_VERSION == 1">catkin</buildtool_depend> 
+  <author email="ruixiang.du@westonrobot.com">Ruixiang Du</author>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
   <build_depend>asio</build_depend>
-  <export></export>
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
 </package>
